@@ -55,9 +55,6 @@ http://junkplusarduino.blogspot.co.uk/p/robot-2.html
 https://github.com/RattyDAVE/ArduinoRobot/wiki/Pins-Used
 
 ## I2C Bus Address
-  | Address | Module |
-  |---      |---     |
-  0x60      |Motorshield
-  0x9       |Line Sensor
-  0x3c      |Display
+
+https://github.com/RattyDAVE/ArduinoRobot/wiki/I2C-Bus-Address
 
