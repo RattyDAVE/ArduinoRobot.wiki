@@ -1,4 +1,4 @@
-  | Digital | Analog | Function | Notes |
+ | Digital | Analog | Function | Notes |
   | ------- | ------ | -------- | ----- |
   D0        |        |RX        |Serial
   D1        |        |TX        |Serial
@@ -9,12 +9,12 @@
   D6        |
   D7        |
   D8        |
-  D9        |        |          |MotorShield Servo S2
-  D10       |        |SS        |IR Receiver - (MotorShield Servo S1 NOT USED)
+  D9        |        |          |MotorShield Servo S2 - H
+  D10       |        |SS        |MotorShield Servo S1 - V
   D11       |        |MOSI
   D12       |        |MISO
   D13       |        |SCK
-  D14       |A0
+  D14       |A0      |          | IR Receiver
   D15       |A1
   D16       |A2
   D17       |A3
